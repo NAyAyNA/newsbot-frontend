@@ -1,0 +1,34 @@
+@layer base {
+  :root {
+    --background: 180 25% 98%;
+    --foreground: 180 15% 15%;
+
+    --chat-bg: linear-gradient(135deg, 180 30% 95%, 180 20% 98%);
+    --chat-user-bg: 180 60% 50%;
+    --chat-user-fg: 180 5% 98%;
+    --chat-bot-bg: 180 5% 96%;
+    --chat-bot-fg: 180 15% 25%;
+    
+    --primary: 180 60% 45%;
+    --primary-foreground: 180 5% 98%;
+    --primary-hover: 180 65% 40%;
+
+    --muted-foreground: 180 10% 45%;
+
+    --border: 180 15% 85%;
+    --input: 180 10% 95%;
+    --ring: 180 60% 50%;
+
+    --message-shadow: 180 20% 75% / 0.1;
+    --typing-dot: 180 50% 60%;
+    --send-button: linear-gradient(135deg, 180 60% 50%, 180 70% 45%);
+
+    --radius: 0.5rem;
+  }
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
